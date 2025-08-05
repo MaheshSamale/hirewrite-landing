@@ -1,0 +1,63 @@
+.final-cta-section {
+    padding: 4rem 2rem;
+    background:#f0f4ff;
+    text-align: center;
+    color: #1a1a1a;
+  }
+  
+  .cta-container {
+    max-width: 800px;
+    margin: auto;
+  }
+  
+  .cta-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .cta-subheading {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .github-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #24292e;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+  }
+  
+  .github-btn:hover {
+    background-color: #000;
+  }
+  
+  .icon {
+    font-size: 1.3rem;
+  }
+  
+  .disclaimer {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  

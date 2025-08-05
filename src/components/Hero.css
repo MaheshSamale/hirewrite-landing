@@ -1,0 +1,95 @@
+.hero-section {
+  padding: 100px 20px;
+  background: #f0f4ff;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #111827;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: #4b5563;
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-inline: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-btn {
+  background-color: #170b47;
+  color: #fff;
+  padding: 20px 80px;
+  border-radius: 8px;
+  font-weight: 900;
+  font-size: large;
+  text-decoration: none;
+  box-shadow: 0 6px 15px rgba(233, 126, 64, 0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: background 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #0c0934;
+}
+
+.hero-logo {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+  border-radius: 10px;
+}
+
+/* Circle highlight for "HireWrite" */
+.highlight-underline {
+  position: relative;
+  display: inline-block;
+  font-weight: 700;
+  color: #eb7c32;
+  z-index: 1;
+  padding-bottom: 5px;
+}
+
+.highlight-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 8px;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='10' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 5 Q20 10, 40 5 T100 5' stroke='%234f46e5' fill='transparent' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  animation: drawUnderline 1s ease-out forwards;
+  z-index: -1;
+}
+
+@keyframes drawUnderline {
+  0% {
+    width: 0;
+    opacity: 0;
+  }
+  100% {
+    width: 100%;
+    opacity: 1;
+  }
+}
+.hero-video {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-video iframe {
+  width: 100%;
+  max-width: 720px;
+  height: 405px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
